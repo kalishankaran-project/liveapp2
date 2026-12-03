@@ -48,7 +48,7 @@ function Login() {
             </div>
             <form className='w-full flex flex-col gap-[30px] items-center' onSubmit={handleLogin}>
                
-                <input type="email" placeholder='emial' className='w-[90%] h-[40px] outline-none border-2
+                <input type="email" placeholder='email' className='w-[90%] h-[40px] outline-none border-2
                 border-orange-600 px-[20px] py-[10px] rounded-lg' onChange={(e)=>setEmail(e.target.value)}
                 value={email}/>
                 <div className='w-[90%] h-[40px] relative'>
